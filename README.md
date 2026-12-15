@@ -28,7 +28,7 @@ python -i [input_folder] -o [output_folder] -s [suffix] -b [bakta_db] -r [refere
 python -i [input_folder] -o [output_folder] -s [suffix] -b [bakta_db] -r [reference_mesh_file] | -l [reference_list] | -d [output_download_refseq] -ds phylogenomy
 ```
 ## Parameters
-### Required para=meters
+### Required parameters
 `-i --input` (required) : Path to the folder containing the annotated genomes (format: genbank)
 
 `-o --output` (required) : path to the output folder.
