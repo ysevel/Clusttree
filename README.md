@@ -68,5 +68,5 @@ snippy >= 4.6.0: https://github.com/tseemann/snippy
 
 ClonalFrameML >= 1.20: https://github.com/xavierdidelot/ClonalFrameML
 
-snp-dists >= 1.20: https://github.com/tseemann/snp-dists 
+snp-dists >= 1.2.0: https://github.com/tseemann/snp-dists 
 
